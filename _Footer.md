@@ -1,0 +1,1 @@
+[Dawid Olko](https://dawidolko.pl) · Licence: [MIT](https://github.com/dawidolko/NeoBank-Platform-Nuxt/blob/main/LICENSE) · Support: [GitHub Sponsors](https://github.com/sponsors/dawidolko) · [Buy Coffee](https://buycoffee.to/dawidolko)
