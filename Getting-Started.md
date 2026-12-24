@@ -10,7 +10,7 @@ cd NeoBank-Platform-Nuxt
 docker compose -f .tools/docker/docker-compose.yml up --build
 ```
 
-This starts PostgreSQL 17, applies migrations, seeds demo data and runs the dev server on http://localhost:3000 (Vite HMR on port 24678). The demo sign-in accounts are listed in the [README](https://github.com/dawidolko/NeoBank-Platform-Nuxt/blob/main/README.md#-getting-started).
+This starts PostgreSQL 17, applies migrations, seeds demo data and runs the dev server on http://localhost:3000 (Vite HMR on port 24678). Enter with one of the demo buttons, or with an account listed in the [README](https://github.com/dawidolko/NeoBank-Platform-Nuxt/blob/main/README.md#-getting-started).
 
 ```bash
 docker compose -f .tools/docker/docker-compose.yml logs -f app
@@ -51,9 +51,9 @@ npm run db:deploy       # prisma migrate deploy
 npm run db:seed         # tsx prisma/seed.ts
 npm run db:reset        # prisma migrate reset --force
 npm run db:studio       # prisma studio
-npm run db:verify       # tsx scripts/verify-ledger.ts (eight ledger invariants)
+npm run db:verify       # tsx scripts/verify-ledger.ts (nine ledger invariants)
 ```
 
 ## Tests
 
-`npm test` runs the unit suites in `tests/`. `tests/transfers.integration.test.ts` needs a real PostgreSQL and skips itself when `DATABASE_URL` is unset, so the unit suite runs anywhere.
+`npm test` runs the unit suites in `tests/`. The integration suites (`tests/*.integration.test.ts`) need a real PostgreSQL and skip themselves when `DATABASE_URL` is unset, so the unit suite runs anywhere.

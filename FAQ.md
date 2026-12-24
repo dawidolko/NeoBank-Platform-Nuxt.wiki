@@ -2,7 +2,11 @@
 
 ### How do I sign in to the demo?
 
-Run `npm run db:seed` (or the Docker stack, which seeds on start). The seed creates one admin and one customer; the credentials come from the `SEED_*` variables in `.env.example` and are listed in the README.
+On the live site, press one of the two demo buttons on the home page: customer or read-only administrator. In your own copy run `npm run db:seed` first (the Docker stack seeds on start).
+
+### Why can the demo administrator not change anything?
+
+The account is public, so the server refuses every write from it. For a working administrator set `SEED_ADMIN_EMAIL` to another address with its own `SEED_ADMIN_PASSWORD` and run the seed.
 
 ### Which Node version?
 
@@ -34,4 +38,4 @@ PostgreSQL aborted the `SERIALIZABLE` transaction under contention and the servi
 
 ### How do I check the ledger is consistent?
 
-`npm run db:verify` runs eight SQL invariants and exits non-zero if any fails. CI runs it after the test suite.
+`npm run db:verify` runs nine SQL invariants and exits non-zero if any fails. CI runs it after the test suite.
