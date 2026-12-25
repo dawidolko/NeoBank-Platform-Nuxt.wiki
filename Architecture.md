@@ -46,6 +46,8 @@ flowchart LR
   V[npm run db:verify] -->|9 SQL invariants| DB
 ```
 
+![Side panel with the two ledger entries of a transfer and their sum of zero](https://raw.githubusercontent.com/dawidolko/NeoBank-Platform-Nuxt/main/docs/screenshots/entry.webp)
+
 ## Key design points
 
 - **Services own the business logic.** Endpoints parse input, call a service and map the result. `executeTransfer` is the only path money can move through.

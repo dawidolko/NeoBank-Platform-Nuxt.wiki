@@ -18,6 +18,8 @@ docker compose -f .tools/docker/docker-compose.yml exec app sh
 docker compose -f .tools/docker/docker-compose.yml down      # add -v to drop the database volume
 ```
 
+![Landing page with a transfer that runs on the page](https://raw.githubusercontent.com/dawidolko/NeoBank-Platform-Nuxt/main/docs/screenshots/landing.webp)
+
 ## Option B: local Node
 
 Prerequisites: Node.js 22 or newer (`engines`), a running PostgreSQL 17.

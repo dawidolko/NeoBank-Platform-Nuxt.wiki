@@ -1,5 +1,7 @@
 # NeoBank Platform
 
+![NeoBank Platform: a picture of the project above a band with its logo, its name and neobank.dawidolko.pl](https://raw.githubusercontent.com/wiki/dawidolko/NeoBank-Platform-Nuxt/images/banner.jpg)
+
 NeoBank is a full-stack retail banking app built with Nuxt 4, TypeScript, Prisma and PostgreSQL. Balances are derived from an immutable double-entry ledger: money moves only through transfers whose entries balance, amounts are `BigInt` minor units end to end, and each transfer runs in a `SERIALIZABLE` transaction with deterministic lock ordering.
 
 Customers hold multi-currency accounts with checksum-valid IBANs, send internal and external transfers, set up standing orders and export statements. Administrators manage users and read an append-only audit log. The project is a portfolio app, not certified for real financial use (no KYC/AML, no PSD2 strong authentication, no 2FA, no payment rails), as the README states.
@@ -24,6 +26,12 @@ Customers hold multi-currency accounts with checksum-valid IBANs, send internal 
 - Public tools: IBAN checker, Polish account number checker, household budget planner, Elixir transfer times.
 - Admin panel: bank-wide stats, user management, all transfers, filterable audit log.
 - `npm run db:verify` re-derives nine ledger invariants straight from SQL.
+
+![Overview with the balance, accounts and spending](https://raw.githubusercontent.com/dawidolko/NeoBank-Platform-Nuxt/main/docs/screenshots/overview.webp)
+
+![Spending by category as labelled bars and by month](https://raw.githubusercontent.com/dawidolko/NeoBank-Platform-Nuxt/main/docs/screenshots/spending.webp)
+
+![Cards with limits, freeze and a demo shop](https://raw.githubusercontent.com/dawidolko/NeoBank-Platform-Nuxt/main/docs/screenshots/cards.webp)
 
 ## Tech stack
 
